@@ -8,6 +8,49 @@
     "iconLock": true,
     "iconUrl": "assets/sparkle.png"
   },
+  "enter": {
+    "show": true,
+    "text": "click to enter"
+  },
+  "theme": {
+    "preset": "light",
+    "bg": "#ffffff",
+    "card": "#ffffff",
+    "ink": "#0b0b0b",
+    "soft": "#3a3a3a",
+    "mute": "#8a8a8a",
+    "line": "#e4e4e4",
+    "accent": "#0b0b0b",
+    "font": "Inter",
+    "radius": 22,
+    "grayscalePfp": false,
+    "bgImage": "",
+    "bgDim": 0,
+    "bgBlur": 0,
+    "glass": false,
+    "effect": "none",
+    "dots": true,
+    "layout": "long",
+    "media": "side",
+    "flow": "screens",
+    "wallpaper": "none",
+    "wallSpeed": 1,
+    "fontName": "",
+    "fontMsg": "",
+    "fontWidgets": "",
+    "fontSocials": "",
+    "grad": {
+      "a": "#e0e0e0",
+      "b": "#ffffff",
+      "c": "#9e9e9e",
+      "angle": 135,
+      "animate": false
+    },
+    "gradBg": false,
+    "gradButtons": false,
+    "gradBorder": false,
+    "tg": {}
+  },
   "hero": {
     "show": true,
     "words": [
@@ -28,10 +71,13 @@
     "decoLock": false,
     "decoUrl": "",
     "statusDot": true,
-    "tagline": "",
+    "tagline": "hi im small and cant reach anything eheheheheheh",
     "location": "Earth",
-    "bio": []
+    "bio": [
+      "hi"
+    ]
   },
+  "badges": [],
   "links": [
     {
       "type": "discord",
@@ -39,6 +85,12 @@
       "url": "https://discord.com/users/1475097454280966245"
     }
   ],
+  "socials": {
+    "style": "pills",
+    "color": "ink",
+    "custom": "#0b0b0b",
+    "size": 16
+  },
   "music": {
     "show": true,
     "mode": "live",
@@ -56,16 +108,22 @@
       }
     ]
   },
+  "widgets": [],
+  "stickers": [],
+  "credit": {
+    "text": "designed by",
+    "name": "hail codax!"
+  },
   "views": {
     "show": true,
-    "ns": "lisa.moe.page",
-    "extra": 0,
+    "extra": 677,
     "label": "views",
     "icon": true,
     "compact": false,
     "count": "daily",
     "keep": false,
-    "size": 13
+    "size": 13,
+    "ns": "lisa.moe.page"
   },
   "guestbook": {
     "show": false,
