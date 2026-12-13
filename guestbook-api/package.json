@@ -1,0 +1,8 @@
+{
+  "name": "lisa-guestbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Guestbook server for lisa.moe.page",
+  "scripts": { "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.50.0" }
+}

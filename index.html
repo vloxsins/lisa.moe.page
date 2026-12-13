@@ -3,246 +3,104 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f5f0">
-  <meta name="description" content="Lisa's little corner of the internet.">
-  <title>Lisa — a little corner of the internet</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --paper: #f7f5f0;
-      --ink: #25251f;
-      --muted: #6e7068;
-      --line: rgba(37, 37, 31, .12);
-      --green: #d8e8d7;
-      --pink: #f4d9cb;
-      --purple: #dcd6ef;
-    }
-
-    * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      letter-spacing: -.025em;
-    }
-
-    a { color: inherit; }
-
-    .wrap {
-      width: min(100% - 48px, 1080px);
-      margin: 0 auto;
-    }
-
-    header {
-      height: 84px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .wordmark {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-      text-decoration: none;
-      font-size: 17px;
-      font-weight: 700;
-      letter-spacing: -.06em;
-    }
-
-    .mark {
-      width: 30px;
-      height: 30px;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      background: var(--ink);
-      color: var(--paper);
-      font-size: 14px;
-      letter-spacing: 0;
-    }
-
-    .nav-note, .eyebrow, .status, .footer-note {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 11px;
-      letter-spacing: .09em;
-      text-transform: uppercase;
-    }
-
-    .nav-note { color: var(--muted); }
-
-    main { padding: 76px 0 54px; }
-
-    .hero {
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      gap: 44px;
-      align-items: center;
-      min-height: 410px;
-    }
-
-    .eyebrow { color: #73856f; }
-
-    h1 {
-      max-width: 650px;
-      margin: 20px 0 18px;
-      font-size: clamp(58px, 10vw, 108px);
-      line-height: .92;
-      letter-spacing: -.085em;
-      font-weight: 650;
-    }
-
-    .intro {
-      max-width: 480px;
-      margin: 0;
-      color: var(--muted);
-      font-size: clamp(17px, 2vw, 20px);
-      line-height: 1.65;
-      letter-spacing: -.035em;
-    }
-
-    .art {
-      position: relative;
-      min-height: 360px;
-      overflow: hidden;
-      display: grid;
-      place-items: center;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--green);
-    }
-
-    .sun {
-      position: absolute;
-      width: 260px;
-      aspect-ratio: 1;
-      top: 38px;
-      right: 28px;
-      border-radius: 50%;
-      background: var(--pink);
-    }
-
-    .orb {
-      position: relative;
-      z-index: 1;
-      width: min(52vw, 230px);
-      aspect-ratio: 1;
-      display: grid;
-      place-items: center;
-      border: 1px solid rgba(37, 37, 31, .26);
-      border-radius: 50%;
-      background: var(--purple);
-      box-shadow: 16px 18px 0 rgba(37, 37, 31, .08);
-      transform: rotate(-9deg);
-    }
-
-    .orb span {
-      color: var(--ink);
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 126px;
-      line-height: 1;
-      letter-spacing: -.12em;
-      transform: translateX(-5px);
-    }
-
-    .art-caption {
-      position: absolute;
-      right: 20px;
-      bottom: 18px;
-      color: rgba(37, 37, 31, .72);
-    }
-
-    .about {
-      display: grid;
-      grid-template-columns: 1fr 2fr;
-      gap: 30px;
-      padding: 30px 0;
-      margin-top: 55px;
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-    }
-
-    h2 {
-      margin: 0;
-      font-size: 15px;
-      font-weight: 600;
-    }
-
-    .about p {
-      max-width: 620px;
-      margin: 0;
-      color: var(--muted);
-      line-height: 1.7;
-    }
-
-    footer {
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      padding: 24px 0 34px;
-      color: var(--muted);
-    }
-
-    .status { color: #73856f; }
-
-    @media (max-width: 720px) {
-      .wrap { width: min(100% - 32px, 560px); }
-      header { height: 70px; }
-      main { padding-top: 44px; }
-      .hero { grid-template-columns: 1fr; gap: 34px; }
-      .art { min-height: 280px; }
-      .sun { width: 210px; }
-      .orb { width: 190px; }
-      .orb span { font-size: 104px; }
-      .about { grid-template-columns: 1fr; gap: 14px; margin-top: 38px; }
-      footer { flex-direction: column; gap: 10px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-    }
-  </style>
+  <meta name="theme-color" content="#ffffff">
+  <title>lisa</title>
+  <meta name="description" content="lisa">
+  <meta property="og:title" content="lisa">
+  <meta property="og:description" content="lisa.moe.page">
+  <meta property="og:image" content="https://cdn.discordapp.com/avatars/1475097454280966245/d092f6e38a6d2c5231359c1f30407eca.png?size=512">
+  <link rel="icon" id="favicon" type="image/png" href="assets/sparkle.png">
+  <link rel="apple-touch-icon" href="assets/sparkle-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/style.css?v=18">
 </head>
-<body>
-  <div class="wrap">
-    <header>
-      <a class="wordmark" href="#top" aria-label="Lisa home">
-        <span class="mark" aria-hidden="true">l</span>
-        <span>lisa</span>
-      </a>
-      <span class="nav-note">personal space</span>
-    </header>
+<body class="locked gray">
+  <button class="enter" id="enter" type="button"><span id="enterText">click to enter</span></button>
 
-    <main id="top">
-      <section class="hero" aria-labelledby="page-title">
-        <div>
-          <p class="eyebrow">A little corner of the internet</p>
-          <h1 id="page-title">Hi, I'm Lisa.</h1>
-          <p class="intro">Welcome to my little corner of the internet. I'm putting things together here — more soon.</p>
+  <div class="bgfx" id="bgfx" aria-hidden="true"><div class="wall" id="wall"></div><div class="bgimg" id="bgimg"></div><canvas id="fx"></canvas></div>
+
+  <nav class="dots" id="dots" aria-label="Section navigation"></nav>
+
+  <main>
+    <section id="top">
+      <div class="hero" id="hero">
+        <div class="banner halftone" id="banner" aria-hidden="true"><div class="art" id="art"></div></div>
+        <div class="logo" aria-label="lisa"><span id="type"></span><span class="cur" aria-hidden="true">_</span></div>
+      </div>
+      <button class="down" id="down" type="button" data-go="info" aria-label="Scroll down"><i class="fa-solid fa-chevron-down"></i><span id="cue">scroll for information</span></button>
+    </section>
+
+    <div class="screens" id="screens"><div class="sc" id="sc">
+    <section id="info">
+      <div class="info">
+        <div class="grid" id="grid">
+          <article class="card" data-reveal>
+            <div class="head">
+              <div class="pfp-wrap">
+                <img class="pfp" id="pfp" src="assets/avatar.png" alt="">
+                <img class="deco" id="deco" alt="" hidden>
+                <span class="status" id="status" hidden></span>
+              </div>
+              <div>
+                <div class="namerow"><h1 id="name">lisa</h1><span class="badges" id="badges"></span></div>
+                <p class="tagline" id="tagline"></p>
+                <div class="thought" id="thought" hidden></div>
+                <div class="meta" id="meta"></div>
+              </div>
+            </div>
+            <div class="bio" id="bio"></div>
+          </article>
+          <aside class="side" id="side"></aside>
         </div>
-        <div class="art" role="img" aria-label="Soft abstract shapes with the letter L">
-          <div class="sun"></div>
-          <div class="orb"><span aria-hidden="true">L</span></div>
-          <span class="art-caption status">hello, world</span>
+      </div>
+    </section>
+
+    <section id="more">
+      <div class="more" id="moreIn">
+        <div class="mrow" id="mrow">
+          <div class="side2" id="side2"></div>
+          <article class="card player" id="player" data-reveal style="--i:1">
+            <div class="ptop">
+              <img class="cover" id="cover" src="assets/avatar.png" alt="">
+              <div class="track">
+                <b id="song">Nothing playing</b>
+                <div class="sub"><span id="artist">&nbsp;</span><span class="live" id="live" hidden>LIVE ON SPOTIFY</span></div>
+                <div class="row">
+                  <button class="pp" id="pp" type="button" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+                  <button class="skip" id="skip" type="button" aria-label="Next song"><i class="fa-solid fa-forward-step"></i></button>
+                  <a class="splink" id="splink" target="_blank" rel="noopener" aria-label="Open on Spotify" hidden><i class="fa-brands fa-spotify"></i></a>
+                  <span id="cur">0:00</span>
+                  <div class="seek" id="seek" role="slider" aria-label="Seek"><i id="bar"></i></div>
+                  <span id="dur">0:00</span>
+                </div>
+              </div>
+            </div>
+            <div class="lyrics" id="lyrics"><div class="lines" id="lines"></div></div>
+            <div class="embed ghost" id="embed"><div id="embedTarget"></div></div>
+          </article>
         </div>
-      </section>
+        <button class="credit" id="credit" type="button" data-reveal style="--i:2"><span id="creditText">designed by</span> <b id="creditName">hail codax!</b></button>
+      </div>
+    </section>
+    </div></div>
+  </main>
 
-      <section class="about" id="about" aria-labelledby="about-title">
-        <h2 id="about-title">A little about this page</h2>
-        <p>This site is just getting started. A few words, favorite things, and links can find their way here when Lisa is ready.</p>
-      </section>
-    </main>
-
-    <footer>
-      <span class="footer-note">lisa.moe.page</span>
-      <span class="footer-note">Made to grow at its own pace</span>
-    </footer>
+  <div class="lock" id="lock" role="dialog" aria-modal="true" aria-label="Unlock editor">
+    <form class="lockbox" id="lockbox">
+      <div class="li"><i class="fa-solid fa-lock" id="lockIcon"></i></div>
+      <h2>Locked</h2>
+      <p>Enter the code to edit this site</p>
+      <input id="code" type="password" autocomplete="off" placeholder="code" aria-label="Code">
+      <button class="go" type="submit">Unlock</button>
+      <div class="err" id="err"></div>
+    </form>
   </div>
+
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/app.js?v=19"></script>
+  <script src="assets/guestbook.js?v=6"></script>
 </body>
 </html>
