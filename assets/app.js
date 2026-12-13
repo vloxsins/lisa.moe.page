@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var LOCK_HASH = 'f7d5b8813ecd896aefc6b5629cef39a9843d83400fce4819deb86e3cef6f33e3';
+  var LOCK_HASH = '8b3f326cff9eee66589a066a667f8d522ee6668b1ae92d4387a35b67dca3863c';
 
   var DEFAULTS = {
     version: 3, lockHash: LOCK_HASH, discordId: '1475097454280966245',
